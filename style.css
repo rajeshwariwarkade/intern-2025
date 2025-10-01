@@ -1,0 +1,708 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    width: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.main-container-div {
+    width: 1200px;
+    height: 630px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 5px;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+}
+
+.bkg-img {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    overflow: hidden;
+    text-align: center;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-left: -950px;
+    margin-top: -300px;
+
+}
+
+.bkg-img1 {
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    overflow: hidden;
+    text-align: center;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-left: -1090px;
+    margin-top: -100px;
+
+}
+
+
+.bkg-img2 {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    overflow: hidden;
+    margin-top: 230px;
+    margin-left: -938px;
+    text-align: center;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+}
+
+
+.bkg-img3 {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    overflow: hidden;
+    text-align: center;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: -190px;
+    margin-left: 1100px;
+
+}
+
+.bkg-img4 {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    overflow: hidden;
+    text-align: center;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 130px;
+    margin-left: 1030px;
+    z-index: 0;
+}
+
+
+#bkg {
+    width: 50px;
+    padding-top: 2px;
+    height: auto;
+}
+
+#bkg1 {
+    width: 60px;
+    padding-top: 5px;
+    height: auto;
+}
+
+#bkg2 {
+    width: 80px;
+    padding-top: 10px;
+    height: auto;
+}
+
+#bkg3 {
+    width: 40px;
+    padding-top: 10px;
+
+    height: auto;
+}
+
+#bkg4 {
+    width: 70px;
+    padding-top: 15px;
+    height: auto;
+}
+
+.phone {
+    border: 6px solid rgb(31, 31, 31);
+    border-radius: 20px;
+    width: 280px;
+    height: 540px;
+    box-shadow: 0 0 10px rgba(8, 8, 8, 0.05);
+}
+
+#hello {
+    margin-left: 80px;
+}
+
+.image-div {
+    height: 150px;
+    object-fit: cover;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+#img {
+    width: 100%;
+    height: auto;
+}
+
+.camera-div-first {
+    position: absolute;
+    width: 84px;
+    height: 25px;
+    background-color: rgb(37, 37, 37);
+    border-radius: 30px;
+    margin-top: -145px;
+    margin-left: 91px;
+    z-index: 1;
+}
+
+.lower-camera-div-first {
+    border: 1px solid black;
+    background-color: rgb(73, 72, 72);
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    margin-left: 60px;
+    margin-top: 4px;
+}
+
+.profile-img-maindiv {
+    margin: 3px;
+}
+
+.profile-img {
+    position: absolute;
+    border: 3px solid white;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin-top: -60px;
+    margin-left: 90px;
+    z-index: 1;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+#img1 {
+    width: 90px;
+    height: auto;
+}
+
+.button-div {
+    border: 1px solid black;
+    background-color: rgb(29, 28, 28);
+    border-radius: 25px;
+    width: 6px;
+    height: 30px;
+    margin-left: -8px;
+    margin-top: -400px;
+
+}
+
+.button-div1 {
+    border: 1px solid black;
+    background-color: rgb(29, 28, 28);
+    border-radius: 25px;
+    width: 6px;
+    height: 35px;
+    margin-left: -8px;
+    margin-top: 5px;
+
+}
+
+.button-div2 {
+    border: 1px solid black;
+    background-color: rgb(29, 28, 28);
+    border-radius: 25px;
+    width: 6px;
+    height: 35px;
+    margin-left: -8px;
+    margin-top: 5px;
+}
+
+.button-div3 {
+    border: 1px solid black;
+    background-color: rgb(29, 28, 28);
+    border-radius: 25px;
+    width: 6px;
+    height: 65px;
+    margin-left: 280px;
+    margin-top: -100px;
+}
+
+.content-div {
+    margin-top: 38px;
+}
+
+.top-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 6px;
+
+}
+
+#h1 {
+    font-size: 23px;
+}
+
+.lower-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-left: 5px;
+}
+
+#header {
+    font-size: 18px;
+}
+
+input,
+select {
+    width: 268px;
+    height: 25px;
+    border: 1px solid #ccc;
+}
+
+
+
+button {
+    width: 250px;
+    height: 33px;
+    margin-top: 20px;
+    margin-left: 11px;
+    border-radius: 10px;
+    background-color: rgb(8, 131, 247);
+    color: white;
+    font-size: 15px;
+    border: none;
+}
+
+/*------phone2css--------*/
+#phone1 {
+    margin-left: -50px;
+}
+
+.nav-div {
+    background-color: black;
+    height: 35px;
+}
+
+#profile-content-icon {
+    display: flex;
+    padding: 3px;
+    color: blue;
+
+
+}
+
+#icon-top {
+    position: absolute;
+    margin-left: 255px;
+}
+
+#para {
+    font-size: 15px;
+}
+
+
+
+.camera-div {
+    position: absolute;
+    width: 80px;
+    height: 21px;
+    background-color: rgb(48, 47, 47);
+    border-radius: 25px;
+    margin-top: -13px;
+    margin-left: 95px;
+    z-index: 1;
+}
+
+.lower-camera-div {
+    border: 1px solid black;
+    background-color: rgb(73, 72, 72);
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    margin-left: 58px;
+    margin-top: 2px;
+
+}
+
+.call-div {
+    position: absolute;
+    width: 60px;
+    height: 15px;
+    background-color: rgb(46, 243, 73);
+    color: white;
+    border-radius: 30px;
+    text-align: center;
+    margin-top: -35px;
+    z-index: 1;
+}
+
+.network-div {
+    position: absolute;
+    color: white;
+    display: flex;
+    width: 65px;
+    margin-top: -30px;
+    margin-left: 220px;
+    z-index: 2;
+    font-size: 11px;
+    gap: 5px;
+}
+
+.profile-div {
+    margin-top: 12px;
+    height: 255px;
+    background-color: rgb(94, 52, 52);
+    color: white;
+}
+
+.profile-img-div {
+    position: absolute;
+    border: 3px solid white;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin-top: 10px;
+    margin-left: 93px;
+    z-index: 1;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+#img2 {
+    width: 90px;
+    height: auto;
+}
+
+.content {
+    margin-top: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#para-div {
+    font-size: 13px;
+}
+
+.icon-div {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 5px;
+}
+
+.img-icon {
+    background-color: rgb(143, 143, 143);
+    border-radius: 5px;
+    width: 62px;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+
+}
+
+.img-icon1 {
+    background-color: rgb(143, 143, 143);
+    border-radius: 5px;
+    width: 62px;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+
+}
+
+.img-icon2 {
+    background-color: rgb(143, 143, 143);
+    border-radius: 5px;
+    width: 62px;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+
+}
+
+.img-icon3 {
+    background-color: rgb(143, 143, 143);
+    border-radius: 5px;
+    width: 62px;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+
+}
+
+#lower-content {
+    display: flex;
+    flex-direction: column;
+    padding-top: 6px;
+    height: 220px;
+
+}
+
+.mobile-div {
+    display: flex;
+    flex-direction: column;
+    padding: 11px;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 4px;
+}
+
+.work-div {
+    display: flex;
+    flex-direction: column;
+    padding: 11px;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 4px;
+}
+
+.email-div {
+    display: flex;
+    flex-direction: column;
+    padding: 11px;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 4px;
+}
+
+.linkedin-div {
+    height: 15px;
+    width: 264px;
+    display: flex;
+    border-radius: 10px;
+    flex-direction: column;
+    padding: 8px;
+    margin-top: 7px;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#inp {
+    width: 200px;
+    height: 20px;
+    border: none;
+
+}
+
+input::placeholder {
+    color: blue;
+}
+
+/*phone3 css*/
+#phone2 {
+    margin-left: -50px;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.main-nav {
+    height: 30px;
+    background-color: rgb(92, 92, 92);
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    font-size: 10px;
+    padding: 2px;
+}
+
+.second-nav {
+    position: absolute;
+    height: 32px;
+    width: 280px;
+    background-color: rgb(92, 92, 92);
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 15px;
+    align-items: center;
+    z-index: 1;
+    margin-top: -9px;
+
+}
+
+#time-location {
+    display: flex;
+    gap: 4px;
+    font-size: 11px;
+
+}
+
+#network-wifi-battery {
+    display: flex;
+    margin-left: 155px;
+    gap: 4px;
+
+}
+
+#angle {
+    margin-left: -30px;
+}
+
+#ellipse {
+    margin-right: -30px;
+}
+
+.container-div {
+    border: 1px solid black;
+    width: auto;
+    height: 490px;
+    background-color: rgb(36, 34, 34);
+    border-radius: 10px;
+    margin-top: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+#content-div1 {
+    border: 1px solid black;
+    width: 180px;
+    height: 230px;
+    background-color: rgb(112, 106, 106);
+    color: white;
+    padding: 5px;
+    font-size: 14px;
+
+    border-radius: 10px;
+    margin-top: -15px;
+}
+
+#content-div2 {
+    border: 1px solid black;
+    width: 130px;
+    height: 40px;
+    background-color: rgb(112, 106, 106);
+
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-left: 5px;
+    margin-left: -43px;
+
+
+}
+
+#circle {
+    width: 28px;
+    height: 28px;
+    font-size: 18px;
+    border-radius: 50%;
+    background-color: red;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.crcle-content-div3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: -35px;
+    gap: 5px;
+}
+
+#crcle-div {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+    border-radius: 50%;
+    background-color: rgb(132, 29, 163);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#content-div3 {
+    border: 1px solid black;
+    width: 180px;
+    height: 70px;
+    background-color: rgb(112, 106, 106);
+    color: white;
+    padding: 5px;
+    font-size: 14px;
+
+    border-radius: 10px;
+
+}
+
+a {
+    color: rgb(97, 97, 241);
+}
+
+#content-div4 {
+    border: 1px solid black;
+    width: 180px;
+    height: 45px;
+    background-color: rgb(112, 106, 106);
+    color: white;
+    font-size: 15px;
+    padding: 5px;
+    font-size: 14px;
+
+    border-radius: 10px;
+
+}
+
+.end-div {
+    position: absolute;
+    border-top: 2px solid rgb(155, 154, 154);
+    background-color: rgb(112, 106, 106);
+    height: 26px;
+    width: 279px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: -37px;
+    align-items: center;
+    color: white;
+}
+
+.line-div {
+    height: 12px;
+    width: 279px;
+    border-radius: 15px;
+    background-color: rgb(112, 106, 106);
+    margin-top: -17px;
+
+}
+
+#inp-div {
+    width: 150px;
+    border: none;
+    background-color: rgb(112, 106, 106);
+}
+
+#inp-div::placeholder {
+    color: lightgray;
+}
